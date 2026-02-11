@@ -1,0 +1,70 @@
+Received: from DS2PR17MB7875.namprd17.prod.outlook.com (::1) by
+ DM4PR17MB6038.namprd17.prod.outlook.com with HTTPS; Wed, 11 Feb 2026 18:33:05
+ +0000
+Authentication-Results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=utags.edu.mx;
+Received: from SA1PR17MB5304.namprd17.prod.outlook.com (2603:10b6:806:1d7::10)
+ by DS2PR17MB7875.namprd17.prod.outlook.com (2603:10b6:8:333::22) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9611.10; Wed, 11 Feb
+ 2026 18:33:03 +0000
+Received: from SA1PR17MB5304.namprd17.prod.outlook.com
+ ([fe80::1fad:7594:37b0:9c3c]) by SA1PR17MB5304.namprd17.prod.outlook.com
+ ([fe80::1fad:7594:37b0:9c3c%4]) with mapi id 15.20.9587.017; Wed, 11 Feb 2026
+ 18:33:02 +0000
+Content-Type: application/ms-tnef; name="winmail.dat"
+Content-Transfer-Encoding: binary
+From: "Iveth Berenice  Lopez Campos" <250737@utags.edu.mx>
+To: "Christopher Ricardo  Reyes  Lopez" <220743@utags.edu.mx>
+Subject: Su Cuenta Sera SUSPENDIDA
+Thread-Topic: Su Cuenta Sera SUSPENDIDA
+Thread-Index: AdybhMiGyLFAfUgPRV6MJtWx7VKbOA==
+Importance: high
+X-Priority: 1
+Date: Wed, 11 Feb 2026 18:33:02 +0000
+Message-ID:
+ <SA1PR17MB53046ABC392617CB6B891EE4EB63A@SA1PR17MB5304.namprd17.prod.outlook.com>
+Accept-Language: es-ES, en-US
+Content-Language: es-ES
+X-MS-Has-Attach: yes
+X-MS-Exchange-Organization-SCL: 1
+X-MS-TNEF-Correlator:
+ <SA1PR17MB53046ABC392617CB6B891EE4EB63A@SA1PR17MB5304.namprd17.prod.outlook.com>
+MIME-Version: 1.0
+X-MS-Exchange-Organization-MessageDirectionality: Originating
+X-MS-Exchange-Organization-AuthSource: SA1PR17MB5304.namprd17.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Internal
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-Network-Message-Id:
+ 8460598c-d9be-4b6d-7464-08de699bfd9c
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic:
+ SA1PR17MB5304:EE_|DS2PR17MB7875:EE_|DM4PR17MB6038:EE_
+Return-Path: 250737@utags.edu.mx
+X-MS-Exchange-Organization-ExpirationStartTime: 11 Feb 2026 18:33:03.0697
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Office365-Filtering-Correlation-Id: 8460598c-d9be-4b6d-7464-08de699bfd9c
+X-Microsoft-Antispam:
+ BCL:0;ARA:13230040|6049299003|366016|7053199007|8096899003|4013099003|41050700001;
+X-Forefront-Antispam-Report:
+ CIP:255.255.255.255;CTRY:;LANG:es;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:SA1PR17MB5304.namprd17.prod.outlook.com;PTR:;CAT:NONE;SFS:(13230040)(6049299003)(366016)(7053199007)(8096899003)(4013099003)(41050700001);DIR:INT;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 11 Feb 2026 18:33:02.8291
+ (UTC)
+X-MS-Exchange-CrossTenant-FromEntityHeader: Hosted
+X-MS-Exchange-CrossTenant-Id: 1c84393c-7af5-41f5-b34f-dd7d9cba4abb
+X-MS-Exchange-CrossTenant-AuthSource: SA1PR17MB5304.namprd17.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-Network-Message-Id: 8460598c-d9be-4b6d-7464-08de699bfd9c
+X-MS-Exchange-CrossTenant-MailboxType: HOSTED
+X-MS-Exchange-CrossTenant-UserPrincipalName: 2tDSxfwxrNaDQrjGZXEvI0kZ6B3+BEuiDZZYuDyfZWEOXQQVcAIdTfUMJ8c5gnYbMizkZ6F83cwZ2I9YzWRWAw==
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: DS2PR17MB7875
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.3404026
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.9611.001
+X-MS-Exchange-ExternalInOutlookResult: NotEnabled
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(425001)(930201)(20251009181)(140003);
+X-Microsoft-Antispam-Message-Info:
+	pTIs18NKO0p9z8WB5Tb+Qj48+3ykoUtW1/KGJ0IVHFv/DYgmofcTKqr5DCsa09pC6ucHISlUichyIAAgVTiA/Ha5tstnU5sm3X5kwKgmfEyhg40jb9DdbySjk1Md9JT4CCsgS+5NpBOb3nzGDJuGDE2F2bTS8h7xW+KK7qoAE8FPVzicAtgALYSH6pm6oqEsKn9o9f3JXoYfcEGWa6pgKjo/cRGIxMN5mln6ZeoTynKQ9c9LOSLawCuBzHYbtnGGImE5PfW8DXTEYvU40XgGploNpT4+YE15A94I79zit9sjQZqjnZPLxXUS4AEz784LM0iIycKy5sE/KFFNzmxn6SI65aUOb38gMkHaoq7j+Gg8alBuiBGSyMQjZcVenKjZF0QkSVoc/f6ngx2IrFZuUQAO+dxuq2HVvgynt6tcTItCEddmXv6aY/1EatqE73MOcKa1i1J1DcXunB3naLpiubHLs7df6OzHCZdR6nEr3gcdwJmS6XczjTMQVJJOgpoDLtK2X1e8E4lIitd9sVuC42G8jAiff3mM8vJNkQLADgCa3y1bLhgRWvoZ7zJ2S0mEMt9ReNYwEUBQMJjlG4e4dsqbgN6YW9fRVbIS0bARHkL0blA9oxqTI6YubqCZWOo4Gs9fwXe/dlEh1QYkqTT+5mCASOBGWvW0K/0GJu7vHie62/4briZlyqI/Ou/nIcTsXYRNl/opcqn3S7tYCY0jbSSqbyXFrP3AvaD86LrxIoF/prqvel3HS/KECVzNu0gILHyjf/tNzVANS4EnNNWaEnydF/S/pz+5ejvNwWxumEEM8w24cfmTZd+yP+S3NwZId7FXt9b2uqvbZCUxAQZpI35jC3ILT6Wk1w8UCa6Y0wE=

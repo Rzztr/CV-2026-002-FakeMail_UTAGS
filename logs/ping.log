@@ -1,0 +1,10 @@
+PING web.blz22prdstr02a.store.core.windows.net (52.239.155.193) 56(84) bytes of data.
+From 52.239.155.193 icmp_seq=1 Destination Host Unreachable
+From 52.239.155.193 icmp_seq=2 Destination Host Unreachable
+From 52.239.155.193 icmp_seq=3 Destination Host Unreachable
+From 52.239.155.193 icmp_seq=4 Destination Host Unreachable
+From 52.239.155.193 icmp_seq=5 Destination Host Unreachable
+
+--- web.blz22prdstr02a.store.core.windows.net ping statistics ---
+5 packets transmitted, 0 received, +5 errors, 100% packet loss, time 4006ms
+

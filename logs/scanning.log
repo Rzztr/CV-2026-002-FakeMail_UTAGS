@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Wed Feb 11 13:20:16 2026 as: nmap -oN logs/scanning.log https://ingresverif21.z13.web.core.windows.net
+Unable to split netmask from target expression: "https://ingresverif21.z13.web.core.windows.net"
+WARNING: No targets were specified, so 0 hosts scanned.
+# Nmap done at Wed Feb 11 13:20:16 2026 -- 0 IP addresses (0 hosts up) scanned in 0.11 seconds
